@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  /* ─── Meridian Duality palette ─────────────────────────── */
+  --color-navy:     #050D1A;
+  --color-midnight: #0B1A2E;
+  --color-copper:   #C47B3F;
+  --color-luminous: #00C8E0;
+  --color-clarity:  #F8FAFC;
+  --color-steel:    #8EA8B4;
+
+  /* ─── Typography ────────────────────────────────────────── */
+  --font-display: "Instrument Sans", sans-serif;
+  --font-sans:    "DM Sans", sans-serif;
+  --font-mono:    "JetBrains Mono", monospace;
+
+  /* ─── Letter-spacing ────────────────────────────────────── */
+  --tracking-label: 0.18em;
+  --tracking-wide:  0.08em;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-navy);
+    color: var(--color-clarity);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .label-caps {
+    font-family: var(--font-display);
+    font-size: 0.625rem;
+    font-weight: 500;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--color-steel);
+  }
+
+  .data-readout {
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--color-luminous);
+  }
+
+  .card-surface {
+    background-color: var(--color-midnight);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+  }
+
+  .divider-copper {
+    border-top: 1px solid var(--color-copper);
+    opacity: 0.4;
+  }
+
+  .divider-cyan {
+    border-top: 1px solid var(--color-luminous);
+    opacity: 0.3;
+  }
+}
+
+/* NAVBAR */
+.logo--wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.logo {
+  width: 100%;
+}
